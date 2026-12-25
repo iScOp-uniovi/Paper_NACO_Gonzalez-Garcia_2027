@@ -1,6 +1,6 @@
 # Data
 
-- [Workflow instances](workflows/) identifies the benchmark inputs.
-- [Host profiles](hosts/) identifies the execution infrastructure used by the scheduler.
+- [Workflow instances](workflows/) contains the 21 benchmark inputs used in the one-hour and five-hour experiments.
+- [Host profile](hosts/hosts-16.json) describes the 16 heterogeneous hosts used in both experiments.
 
-The supplementary release will include the experiment configurations and the information needed to match each configuration to its workflow and host profile.
+The experiment configurations will be included in the supplementary release.
